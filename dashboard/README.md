@@ -11,6 +11,12 @@ python -m pip install -r dashboard/requirements.txt
 streamlit run dashboard/streamlit_app.py
 ```
 
-## Deployment
+## Deploy to Streamlit Community Cloud
 
-Use `dashboard/streamlit_app.py` as the Streamlit Community Cloud entry point.
+1. Open `https://share.streamlit.io` and sign in with GitHub account **Chimzor**.
+2. Create an app from `Chimzor/BAN6800_Module2_UK_Bank_Analytics`.
+3. Select branch `module5-dashboard`.
+4. Set the app file path to `dashboard/streamlit_app.py`.
+5. Copy the generated `streamlit.app` URL into the Module 5 presentation and submission form.
+
+The live URL is pending deployment. The dashboard is a validation display; it does not provide a customer scoring workflow.
