@@ -19,4 +19,6 @@ streamlit run dashboard/streamlit_app.py
 4. Set the app file path to `dashboard/streamlit_app.py`.
 5. Copy the generated `streamlit.app` URL into the Module 5 presentation and submission form.
 
-The live URL is pending deployment. The dashboard is a validation display; it does not provide a customer scoring workflow.
+Live dashboard: https://ban6800module2ukbankanalytics-j8qjtxaksab2kchs5zbmyq.streamlit.app/
+
+The dashboard is a validation display; it does not provide a customer scoring workflow.
