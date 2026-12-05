@@ -28,6 +28,10 @@ The P6 UK customer profile dataset supports exploratory analysis and initial seg
 │   ├── raid_log.md
 │   ├── sprint_backlog.md
 │   └── submission_checklist.md
+├── dashboard/
+│   ├── data/
+│   ├── requirements.txt
+│   └── streamlit_app.py
 ├── src/
 │   ├── churn_predictor.py
 │   ├── data_loader.py
@@ -54,3 +58,10 @@ pytest
 ```
 
 Do not commit customer data, secrets, salts, or credentials. Raw personal data must remain in approved UK-hosted storage.
+
+## Module 5 stakeholder dashboard
+
+The Streamlit dashboard in `dashboard/streamlit_app.py` translates the Module 4
+validation evidence for non-technical stakeholders. It keeps the model status
+`withheld`, labels the executed outcome as a high-value proxy rather than churn,
+and prohibits customer decision use.
